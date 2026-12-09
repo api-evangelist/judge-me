@@ -64,7 +64,7 @@
 > Full detail: **[Where this data comes from](https://apievangelist.com/about/where-our-data-comes-from)**
 <!-- API-EVANGELIST-PROVENANCE:END -->
 
-Judge.me is a product reviews platform for Shopify and other e-commerce storefronts, collecting photo and video reviews, star ratings, site reviews, and Q&A. The Judge.me REST API at https://judge.me/api/v1 lets developers list and import reviews, fetch ready-to-render widget HTML, resolve products, send review requests, and build OAuth apps authenticated with a shop_domain plus public or private api_token.
+Judge.me is a leading product reviews platform designed for Shopify and other e-commerce storefronts. It enables merchants to collect photo and video reviews, star ratings, site reviews, and Q&A from customers, helping build trust and increase conversion rates. The Judge.me REST API at https://judge.me/api/v1 provides endpoints for developers to list and import reviews, fetch ready‑to‑render widget HTML, resolve product identifiers, and trigger review request emails. It supports OAuth authentication using a shop domain and API token, allowing seamless integration with custom applications and third‑party services.
 
 **Areas:** Reviews · E-Commerce · Shopify · Ratings · Social Proof
 
@@ -87,7 +87,24 @@ Each property below is a page on APIs.io carrying the machine-readable artifact 
 
 Which operations an agent can call, which act, and which need a human in the loop.
 
-- [Judge Me Agentic Access](https://apis.io/agentic-access/judge-me/judge-me-agentic-access/)
+- [Judge.me Agentic Access](https://apis.io/agentic-access/judge-me/judge-me-agentic-access/)
+
+#### JSON Schema (6)
+
+The data models the API reads and writes.
+
+- [CreateReviewRequest](https://apis.io/schemas/judge-me/judge-me-create-review-request/)
+- [ProductLookup](https://apis.io/schemas/judge-me/judge-me-product-lookup/)
+- [Review](https://apis.io/schemas/judge-me/judge-me-review/)
+- [ReviewList](https://apis.io/schemas/judge-me/judge-me-review-list/)
+- [ReviewRequest](https://apis.io/schemas/judge-me/judge-me-review-request/)
+- [WidgetResponse](https://apis.io/schemas/judge-me/judge-me-widget-response/)
+
+#### JSON-LD (1)
+
+Linked-data contexts for the provider's vocabulary.
+
+- [Judge Me Context](https://apis.io/jsonld/judge-me/judge-me-context/)
 
 #### Collections (3)
 
@@ -97,30 +114,45 @@ Postman and Open Collection request collections.
 - [Judge.me Products API](https://apis.io/collections/judge-me/open-judge-me-products-api/)
 - [Judge.me Products Widgets API](https://apis.io/collections/judge-me/open-judge-me-widgets-api/)
 
+#### Overlays (4)
+
+OpenAPI overlays, including conversational phrasing for each operation.
+
+- [Judge.me Products Api Phrasing Overlay](https://apis.io/overlays/judge-me/judge-me-products-api-phrasing-overlay/)
+- [Judge.me Review Requests Api Phrasing Overlay](https://apis.io/overlays/judge-me/judge-me-review-requests-api-phrasing-overlay/)
+- [Judge.me Reviews Api Phrasing Overlay](https://apis.io/overlays/judge-me/judge-me-reviews-api-phrasing-overlay/)
+- [Judge.me Widgets Api Phrasing Overlay](https://apis.io/overlays/judge-me/judge-me-widgets-api-phrasing-overlay/)
+
+#### Governance rules (1)
+
+Spectral rulesets for the provider's contracts.
+
+- [Judge.me API Rules](https://apis.io/rules/judge-me/judge-me-rules/)
+
 #### Security (2)
 
 Authentication, trust centre, and vulnerability disclosure.
 
-- [Judge Me Authentication](https://apis.io/security/judge-me/judge-me-authentication/)
-- [Judge Me Domain Security](https://apis.io/security/judge-me/judge-me-domain-security/)
+- [Judge.me Authentication](https://apis.io/security/judge-me/judge-me-authentication/)
+- [Judge.me Domain Security](https://apis.io/security/judge-me/judge-me-domain-security/)
 
 #### Plans and pricing (1)
 
 Published plans, tiers and prices.
 
-- [Judge Me Plans Pricing](https://apis.io/plans/judge-me/judge-me-plans-pricing/)
+- [Judge.me Plans Pricing](https://apis.io/plans/judge-me/judge-me-plans-pricing/)
 
 #### Rate limits (1)
 
 Published request limits.
 
-- [Judge Me Rate Limits](https://apis.io/rate-limits/judge-me/judge-me-rate-limits/)
+- [Judge.me Rate Limits](https://apis.io/rate-limits/judge-me/judge-me-rate-limits/)
 
 #### FinOps (1)
 
 What the API costs to run, by operation.
 
-- [Judge Me Finops](https://apis.io/finops/judge-me/judge-me-finops/)
+- [Judge.me Finops](https://apis.io/finops/judge-me/judge-me-finops/)
 
 ## Where to find this API
 
@@ -128,22 +160,27 @@ Links to the company's own pages. This repository publishes no copy of their spe
 
 - [Website](https://judge.me/)
 - [Documentation](https://judge.me/api/docs)
+- [Pricing](https://judge.me/pricing)
+- [Changelog](https://judge.me/app/changelog)
 - [Blog](https://judge.me/blog)
+- [Terms of service](https://judge.me/terms)
+- [Privacy policy](https://judge.me/privacy)
+- [Status](https://status.judge.me/)
 
 ## API Evangelist rating
 
-**Kin Score 25.5** — emerging · rubric 0.24.0 · scored 2026-10-17
+**Kin Score 27.1** — thin · rubric 0.30.0 · scored 2026-12-05
 
 | Facet | Score |
 |---|---|
 | Discoverability | 66.1 |
-| Contract quality | 47.8 |
-| Contract governance | 0.0 |
-| Operational transparency | 5.3 |
+| Contract quality | 52.0 |
+| Contract governance | 13.6 |
+| Operational transparency | 4.8 |
 | Developer ergonomics | 32.1 |
-| Access clarity | 5.3 |
+| Access clarity | 4.3 |
 
-**Agent readiness 17.9** — agent-aware
+**Agent readiness 19.2** — agent-aware
 
 | Agent-readiness dimension | Result |
 |---|---|
@@ -166,8 +203,15 @@ Links to the company's own pages. This repository publishes no copy of their spe
 | Protected Resource Metadata | — |
 | Dynamic Client Registration | — |
 | Agentic Commerce | — |
+| Pagination Ratio | na |
+| Operation Distinctiveness | distinct |
+| MCP Tool Quality | na |
+| Onboarding Descriptor | — |
+| Dns Aid Index | na |
+| Markdown Negotiation | na |
+| Unattended Agent Grants | na |
 
-**Regulatory alignment 11.8** — Horizontal (data, software, accessibility, platform)
+**Regulatory alignment 5.9** — Horizontal (data, software, accessibility, platform)
 
 The rubric is published at [github.com/api-evangelist/kin-score](https://github.com/api-evangelist/kin-score). The per-check breakdown behind these numbers — which checks were earned, partial or missed — along with score history and how this provider compares to its peers, is available at [apis.io/providers/judge-me/](https://apis.io/providers/judge-me/).
 
