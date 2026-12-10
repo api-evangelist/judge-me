@@ -72,12 +72,20 @@ Judge.me is a leading product reviews platform designed for Shopify and other e-
 
 Everything profiled for Judge.me is published on APIs.io rather than in this repository. Start at the provider page — **[apis.io/providers/judge-me/](https://apis.io/providers/judge-me/)** — or go straight to one of the APIs or properties below.
 
-### APIs (4)
+### APIs (12)
 
 - [Judge.me Products API](https://apis.io/apis/judge-me/judge-me-products-api/) — Resolve external product handles or ids to internal Judge.me product ids.
 - [Judge.me Review Requests API](https://apis.io/apis/judge-me/judge-me-review-requests-api/) — Trigger review request emails to customers.
 - [Judge.me Reviews API](https://apis.io/apis/judge-me/judge-me-reviews-api/) — List and create product and store reviews.
 - [Judge.me Widgets API](https://apis.io/apis/judge-me/judge-me-widgets-api/) — Ready-to-render review widget HTML.
+- [Judge.me Main Widgets API](https://apis.io/apis/judge-me/judge-me-main-widgets-api/) — In this section, you can find main [Judge.me widgets](https://help.judge.me/en/articles/8415708-overview-of-the-judge-me-widgets) used to display Judge.me…
+- [Judge.me Other Widgets API](https://apis.io/apis/judge-me/judge-me-other-widgets-api/) — In this section, you can find other widget information that is not commonly used alone but can be combined in different ways to make a more meaningful widget.
+- [Judge.me Private Replies API](https://apis.io/apis/judge-me/judge-me-private-replies-api/) — The Private Replies API from Judge.me, for private replies.
+- [Judge.me Replies API](https://apis.io/apis/judge-me/judge-me-replies-api/) — The Replies API from Judge.me, for replies.
+- [Judge.me Reviewers API](https://apis.io/apis/judge-me/judge-me-reviewers-api/) — The Reviewers API from Judge.me, for reviewers.
+- [Judge.me Settings API](https://apis.io/apis/judge-me/judge-me-settings-api/) — The Settings API from Judge.me, for settings.
+- [Judge.me Shops API](https://apis.io/apis/judge-me/judge-me-shops-api/) — The Shops API from Judge.me, for shops.
+- [Judge.me Webhooks API](https://apis.io/apis/judge-me/judge-me-webhooks-api/) — Subscribe to an event happens in Judge.me. Judge.me will send a POST request to the registered URL containing relevant information for each event. Common…
 
 ### Published properties
 
@@ -161,6 +169,7 @@ Links to the company's own pages. This repository publishes no copy of their spe
 - [Website](https://judge.me/)
 - [Documentation](https://judge.me/api/docs)
 - [Pricing](https://judge.me/pricing)
+- [Support](https://help.judge.me/en/)
 - [Changelog](https://judge.me/app/changelog)
 - [Blog](https://judge.me/blog)
 - [Terms of service](https://judge.me/terms)
